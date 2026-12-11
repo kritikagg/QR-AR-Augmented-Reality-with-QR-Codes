@@ -413,7 +413,7 @@ By combining QR detection, 3D geometry, pose estimation and real-time image proc
 
 ## Author
 
-**[Your Name]**
+**KRITIKA GARG**
 
 Developed as a computer vision / augmented reality project using Python and OpenCV.
 
